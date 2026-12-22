@@ -183,6 +183,10 @@ if(BUILD_TESTING)
   target_link_libraries(attr_test atl)
   add_test(NAME atl_attr_test COMMAND attr_test)
 
+  add_executable(attr_decode_test attr_decode_test.c)
+  target_link_libraries(attr_decode_test atl)
+  add_test(NAME atl_attr_decode_test COMMAND attr_decode_test)
+
   add_executable(atom_test atom_test.c)
   target_link_libraries(atom_test atl)
 
